@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barre de navigation -->
+     <header class="header">
+
+    <nav>
+
+        <ul class="menu">
+
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#"> A propos</a></li>
+            <li><a href="#">Nos Menus</a></li>
+            <li><a href="#">Témoignages</a></li>
+            <li><a href="#">Contact</a></li>
+            
+        </ul>
+    </nav>
+
+    <form class="search-form" action="">
+        <input type="search" name="AM" placeholder="recherche">
+    </form>
+
+     </header>
+     <!-- Section Accueil -->
+      <section>
+        <h2>Bienvenune au Restaurant</h2>
+        <p>Le bon gout chez nous</p>
+        <img src="photos/image1.jpg" alt="Image du restaurant" width="250px">
+
+      </section>
+
+      <!-- Section A propos -->
+        <section>
+            <h2>A propos de nous</h2>
+            <p>Nous sommes un restaurant qui offre une expérience culinaire unique avec des plats délicieux et un service exceptionnel.</p>
+            <img src="photos/image2.jpg" alt="Image2" width="250px">
+        </section>
+
+        <!-- Section Nos Menus -->
+         <section>
+            <h2>Nos Menus</h2>
+            <p>Découvrez notre variété de plats, des entrées aux desserts, préparés avec des ingrédients frais et de qualité.</p>
+            <h3>liste des plats :</h3>
+            <ul>
+                <li>Soupe de légume</li>
+                <li>Filet de Saumon</li>
+                <li>Tarte au chocolat</li>
+            </ul>
+
+            <h3>Menu déjeuner</h3>
+            <ol>
+                <li>Foie gras</li>
+                <li>Filet mignon</li>
+                <li>Desert</li>
+            </ol>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Plat</th>
+                        <th>Prix</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <td>Soupe de légume</td>
+                    <td>5000francs</td>
+                </tr>
+                <tr>
+                    <td>Filet de Saumon</td>
+                    <td>10.000francs</td>
+                </tr>
+                <tr>
+                    <td>Tarte au chocolat</td>
+                    <td>4000francs</td>
+                </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <!-- Section Témoignages -->
+         <section>
+            <h2>Témoignages</h2>
+            <p>Ce que disent nos clients :</p>
+            <blockquote>
+                "Un repas exceptionnel et un service impeccable !" - Jean D.
+        </section>
+
+        <!-- Section Contact -->
+         <section>
+            <h2>Contact</h2>
+            <p>Pour toute réservation ou question, n'hésitez pas à nous contacter via le formulaire si dessous. :</p>
+
+            <form action="#" method="post">
+                <label for="name">Nom :</label>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Message :</label><br>
+                <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+
+                <input type="submit" value="Envoyer">
+            </form>
+        </section>
+
+        <!-- Pied de page -->
+         <footer>
+            <p>copyright &copy; 2024 Restaurant. Tous droits réservés.</p>
+         </footer>
+
+</body>
+</html>
